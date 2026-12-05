@@ -1,2 +1,2 @@
 # QA-Testing-Portfolio
-Manual and API testing projects.
+All testing projects of Mujtaba Khan are in this repo.
